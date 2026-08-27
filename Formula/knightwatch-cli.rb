@@ -1,33 +1,34 @@
 class KnightwatchCli < Formula
   desc "Command-line interface client for knightwatch"
   homepage "https://github.com/YofaGh/knightwatch"
-  version "1.0.3"
+  version "1.0.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-cli/1.0.3/kwctl-aarch64-apple-darwin.tar.gz"
-      sha256 "e801052dcecf7d7fac3e1ab0b6192b93e6321cbe48dff02edefbe0ef34b53648"
+      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-cli/1.0.4/kwctl-aarch64-apple-darwin.tar.gz"
+      sha256 "2412d4e98f0347466fbb0a9c6438a5bdb6f21cab3afe8a6cd3779fb4c78d38df"
     end
     on_intel do
-      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-cli/1.0.3/kwctl-x86_64-apple-darwin.tar.gz"
-      sha256 "a140fb5191a39526ed89e0765a90c68d3f81eabbdfc74acb63aee6c8dd9082fe"
+      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-cli/1.0.4/kwctl-x86_64-apple-darwin.tar.gz"
+      sha256 "da4c53c2d63d3570842e3b0426837f329e1a9bd3b4d74b8af1cccdbdf49f8d64"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-cli/1.0.3/kwctl-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "34ea706e4a68599d42a2888cc945217b7dfeb116ee86613add82dfc2e10ff3b3"
+      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-cli/1.0.4/kwctl-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ca121350f94463b61573d42f5d70387a8cf316c1cc745472ca29074197130a28"
     end
     on_intel do
-      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-cli/1.0.3/kwctl-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1a107c90034b93a656abd92e55c7c38f3b64bb56fb42a505e208bddc2f4bf6d0"
+      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-cli/1.0.4/kwctl-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "23895ccc15a7b4f2c234cf6503e833804bac00c118cfbe19c9c2f78699132ac7"
     end
   end
 
   def install
     bin.install "kwctl"
+    bin.install "kw-systemd-helper" if OS.linux? && File.exist?("kw-systemd-helper")
   end
 
   test do

@@ -1,28 +1,28 @@
 class Knightwatch < Formula
   desc "System Monitoring tool"
   homepage "https://github.com/YofaGh/knightwatch"
-  version "1.0.23"
+  version "1.0.24"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch/1.0.23/knightwatch-aarch64-apple-darwin.tar.gz"
-      sha256 "8df51ae28983843cae18720418d252b98a0f0b6d162dcb409aa66a2b4ed37703"
+      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch/1.0.24/knightwatch-aarch64-apple-darwin.tar.gz"
+      sha256 "2f40eb64b82c16cfdf297c6f2bbcbc486cecb65d840c1c1adfe1c22d93eb2eed"
     end
     on_intel do
-      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch/1.0.23/knightwatch-x86_64-apple-darwin.tar.gz"
-      sha256 "61742f1185e6a5417c515ce64db7daba97917c8fc814dd3a64431a826c890258"
+      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch/1.0.24/knightwatch-x86_64-apple-darwin.tar.gz"
+      sha256 "9978436ea4b78f3bbd57fd97611161b497ad4cfd0cd97108c30f1b5393e39cd5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch/1.0.23/knightwatch-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cc2ef879a94e352676e07481978d4b7702ef38df42c30b6dc92dc216e9ce0057"
+      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch/1.0.24/knightwatch-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "99a76ca7bc3fbcc5d0a5b5456802742165b3fec5acedd040cfc38e4d65ee0d5f"
     end
     on_intel do
-      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch/1.0.23/knightwatch-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d801b09bd0793edec652f0082b75c32a9ce18d14cd37f671784afcfa31dce541"
+      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch/1.0.24/knightwatch-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d3845463f230c1f3ef7e76e49804d21cd324c245d8ce5f59a6fc976de500a218"
     end
   end
 

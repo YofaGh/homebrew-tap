@@ -1,28 +1,28 @@
 class KnightwatchTui < Formula
   desc "Terminal user interface client for knightwatch"
   homepage "https://github.com/YofaGh/knightwatch"
-  version "2.0.0"
+  version "2.1.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-tui/2.0.0/kwtui-aarch64-apple-darwin.tar.gz"
-      sha256 "9b673ba19c34e0e332425144cfb9811e01d911a26b2fee39b7c52eb70cf66cc3"
+      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-tui/2.1.0/kwtui-aarch64-apple-darwin.tar.gz"
+      sha256 "df86d938c337fd7d0327ce6937902cec739b37d58c6b2137aad7514ddb007d07"
     end
     on_intel do
-      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-tui/2.0.0/kwtui-x86_64-apple-darwin.tar.gz"
-      sha256 "e574e52f70f97f9c3f5497df865f77bb87dece3e6dfd4c9209f3887db81d6c12"
+      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-tui/2.1.0/kwtui-x86_64-apple-darwin.tar.gz"
+      sha256 "b8507be1194b0bef827f01e00e058e241eb9ff56bec45e22123cc676ba2ded3a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-tui/2.0.0/kwtui-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7e22c330fb331b374399216c1274cf3706b50a355bc23fdd57476855bfab98b0"
+      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-tui/2.1.0/kwtui-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c93fd02ac99c80fcf18d7be7c9cc738da2ebe7ff46e6f77af23a645cd19c6558"
     end
     on_intel do
-      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-tui/2.0.0/kwtui-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d2473a04c0ebf5eb6d5198bd17c85be42d55b1a98619a19b73879ff10f317a88"
+      url "https://github.com/YofaGh/knightwatch/releases/download/knightwatch-tui/2.1.0/kwtui-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "18daf7c66a62754280c6cb347d0d5c894d5b0318117ac1c27f70877fff9a8817"
     end
   end
 
